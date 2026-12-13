@@ -70,7 +70,7 @@ results/
 
 ## Limitações
 
-- A simulação da manobra não inclui o achatamento da Terra (J2), a pressão de
+- A simulação da manobra não inclui, a pressão de
   radiação solar nem as perturbações do Sol e da Lua.
 - Os impulsos são instantâneos.
 - A temperatura exosférica é constante.
